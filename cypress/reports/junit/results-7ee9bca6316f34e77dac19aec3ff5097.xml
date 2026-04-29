@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="7.521" tests="6" failures="1">
+  <testsuite name="Root Suite" timestamp="2026-04-20T15:45:31" tests="6" file="cypress\e2e\workingWithAPIs.cy.js" time="7.520" failures="1">
+    <testcase name="first test" time="0.170" classname="first test">
+      <failure message="`cy.session()` was passed an invalid option: **cacheAccrossSpecs**
+Available options are: `validate`
+
+https://on.cypress.io/session" type="CypressError"><![CDATA[CypressError: `cy.session()` was passed an invalid option: **cacheAccrossSpecs**
+Available options are: `validate`
+
+https://on.cypress.io/session
+    at <unknown> (https://conduit.bondaracademy.com/__cypress/runner/cypress_runner.js:136580:74)
+    at Array.forEach (<anonymous>)
+    at Context.session (https://conduit.bondaracademy.com/__cypress/runner/cypress_runner.js:136577:33)
+    at wrapped (https://conduit.bondaracademy.com/__cypress/runner/cypress_runner.js:146312:43)
+From Your Spec Code:
+    at Context.eval (webpack://conduit-cypress/./cypress/support/commands.js:57:7)
+    at wrapped (https://conduit.bondaracademy.com/__cypress/runner/cypress_runner.js:146312:43)]]></failure>
+    </testcase>
+    <testcase name="modify api response" time="1.838" classname="modify api response">
+    </testcase>
+    <testcase name="Router matcher" time="0.500" classname="Router matcher">
+    </testcase>
+    <testcase name="waiting for apis" time="1.021" classname="waiting for apis">
+    </testcase>
+    <testcase name="delete article" time="2.677" classname="delete article">
+    </testcase>
+    <testcase name="api testing" time="0.987" classname="api testing">
+    </testcase>
+  </testsuite>
+</testsuites>

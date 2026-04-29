@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="8.212" tests="6" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-04-20T15:55:54" tests="6" file="cypress\e2e\workingWithAPIs.cy.js" time="8.210" failures="0">
+    <testcase name="first test" time="2.499" classname="first test">
+    </testcase>
+    <testcase name="modify api response" time="1.093" classname="modify api response">
+    </testcase>
+    <testcase name="Router matcher" time="0.510" classname="Router matcher">
+    </testcase>
+    <testcase name="waiting for apis" time="0.935" classname="waiting for apis">
+    </testcase>
+    <testcase name="delete article" time="2.077" classname="delete article">
+    </testcase>
+    <testcase name="api testing" time="0.931" classname="api testing">
+    </testcase>
+  </testsuite>
+</testsuites>

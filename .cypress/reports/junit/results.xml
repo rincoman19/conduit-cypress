@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<testsuites>
+<testsuite name="Root Suite" timestamp="2026-04-20T14:43:42" tests="1" file="cypress/e2e/workingWithAPIs.cy.js" time="3.494" failures="0">
+  
+  <testcase name="delete article" time="3.443" classname="delete article"></testcase>
+  
+</testsuite>
+
+<testsuite name="Root Suite" timestamp="2026-04-20T14:43:32" tests="4" file="cypress/e2e/data-driven.cy.js" time="6.383" failures="0">
+  
+  <testcase name="first test 12" time="2.863" classname="first test 12"></testcase>
+  
+  <testcase name="first test 123" time="0.920" classname="first test 123"></testcase>
+  
+  <testcase name="first test 12345678901234567890" time="1.096" classname="first test 12345678901234567890"></testcase>
+  
+  <testcase name="first test 123456789012345678901" time="1.303" classname="first test 123456789012345678901"></testcase>
+  
+</testsuite>
+
+</testsuites>

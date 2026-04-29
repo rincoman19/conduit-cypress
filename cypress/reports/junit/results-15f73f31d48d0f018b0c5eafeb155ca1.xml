@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="6.432" tests="4" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-04-20T15:48:01" tests="4" file="cypress\e2e\data-driven.cy.js" time="6.429" failures="0">
+    <testcase name="first test 12" time="2.729" classname="first test 12">
+    </testcase>
+    <testcase name="first test 123" time="0.976" classname="first test 123">
+    </testcase>
+    <testcase name="first test 12345678901234567890" time="1.188" classname="first test 12345678901234567890">
+    </testcase>
+    <testcase name="first test 123456789012345678901" time="1.400" classname="first test 123456789012345678901">
+    </testcase>
+  </testsuite>
+</testsuites>

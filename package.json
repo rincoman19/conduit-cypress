@@ -1,0 +1,25 @@
+{
+  "name": "conduit-cypress",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "delete:reports": "rmdir /s /q cypress/reports/* || true",
+    "prereport": "npm run delete:reports",
+    "junit:merge": "npx junit-merge -d cypress/reports/junit -o cypress/reports/junit/results.xml",
+    "cy_run_dev": "npx cypress open --env username='hello@test.com',password='123121'",
+    "cy_run_QA": "npx cypress open --env username=$USER_NAME,password=$PASSWORD",
+    "cy:run:all": "npm run prereport && cypress run || true && npm run junit:merge"
+  },
+  "devDependencies": {
+    "@cypress/grep": "^6.0.0",
+    "@faker-js/faker": "^10.4.0",
+    "cypress": "^15.14.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "cypress-multi-reporters": "^2.0.5",
+    "mocha-junit-reporter": "^2.2.1"
+  }
+}
